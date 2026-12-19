@@ -50,6 +50,8 @@ This is one reason the labeled model works better.
 ## Demo
 ![App](images/app.png)
 
+Live demo: https://akshay-007-bit-support-ticket-classifier.streamlit.app/
+
 ## What I learned
 - A very high score on easy data can still fail on real messages
 - Testing on messages the model has never seen is important
